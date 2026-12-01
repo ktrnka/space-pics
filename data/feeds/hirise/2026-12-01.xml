@@ -1,0 +1,23 @@
+
+<rss version="0.91">
+	<channel>
+		<title>HiRISE: High Resolution Imaging Science Experiment (NASA)</title>
+		<link>https://uahirise.org</link>
+		<description>Updates from the HiRISE camera onboard the Mars Reconnaissance Orbiter (MRO/NASA). We are based at the University of Arizona in Tucson, Ariz.</description>
+		<language>en-us</language>
+		<managingEditor>editor@uahirise.org (Ari)</managingEditor>
+		<pubDate>Tue, 1 Dec 2026 8:41:56 MST</pubDate>		
+
+
+		<item><title>HiPOD: Steep Slopes inside an Impact Crater</title><link>https://uahirise.org/ESP_093018_1900</link><description><![CDATA[<img src='https://static.uahirise.org/hipod/ESP_093018_1900.jpg' alt='HiRISE Picture of the Day for Tue, 1 Dec 2026' border='0' width='960' height='720' /><br />The ridges within this crater have been eroded slowly over time due to a variety of factors, giving the regions between the ridges a softer, dustier appearance.  (NASA/JPL-Caltech/University of Arizona)]]></description></item>
+		
+
+		
+
+		
+		
+
+
+	</channel>
+</rss>
+
