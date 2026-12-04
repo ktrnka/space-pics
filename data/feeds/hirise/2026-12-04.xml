@@ -1,0 +1,23 @@
+
+<rss version="0.91">
+	<channel>
+		<title>HiRISE: High Resolution Imaging Science Experiment (NASA)</title>
+		<link>https://uahirise.org</link>
+		<description>Updates from the HiRISE camera onboard the Mars Reconnaissance Orbiter (MRO/NASA). We are based at the University of Arizona in Tucson, Ariz.</description>
+		<language>en-us</language>
+		<managingEditor>editor@uahirise.org (Ari)</managingEditor>
+		<pubDate>Fri, 4 Dec 2026 8:37:33 MST</pubDate>		
+
+
+		<item><title>HiPOD: A Chaos Region in Ariadnes Colles</title><link>https://uahirise.org/hipod/ESP_077509_1445</link><description><![CDATA[<img src='https://static.uahirise.org/hipod/ESP_077509_1445.jpg' alt='HiRISE Picture of the Day for Fri, 4 Dec 2026' border='0' width='960' height='720' /><br />Our science rationale for this observation reads: &ldquo;A HiRISE observation of the chaos region is needed to further investigate the origin of this region. Was this region once an ancient inland ocean?&rdquo; Ariadnes Colles covers an area of 180 x 160 sq km, roughly half the size of Estonia.  (NASA/JPL-Caltech/University of Arizona)]]></description></item>
+		
+
+		
+
+		
+		
+
+
+	</channel>
+</rss>
+
