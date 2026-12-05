@@ -1,0 +1,23 @@
+
+<rss version="0.91">
+	<channel>
+		<title>HiRISE: High Resolution Imaging Science Experiment (NASA)</title>
+		<link>https://uahirise.org</link>
+		<description>Updates from the HiRISE camera onboard the Mars Reconnaissance Orbiter (MRO/NASA). We are based at the University of Arizona in Tucson, Ariz.</description>
+		<language>en-us</language>
+		<managingEditor>editor@uahirise.org (Ari)</managingEditor>
+		<pubDate>Sat, 5 Dec 2026 8:35:56 MST</pubDate>		
+
+
+		<item><title>HiPOD: Got Rhythmite?</title><link>https://uahirise.org/hipod/ESP_072168_1665</link><description><![CDATA[<img src='https://static.uahirise.org/hipod/ESP_072168_1665.jpg' alt='HiRISE Picture of the Day for Sat, 5 Dec 2026' border='0' width='960' height='720' /><br />To do science with rhythmite,  one must map rhythmite! A rhythmite consists of layers of sediment or sedimentary rock which are laid down with an obvious periodicity and regularity. With this observation, we want to confirm and extend lovely rhythmite detection in Galdakao Crater, named after the town of Galdakao in the Basque country of Spain.  (NASA/JPL-Caltech/University of Arizona)]]></description></item>
+		
+
+		
+
+		
+		
+
+
+	</channel>
+</rss>
+
