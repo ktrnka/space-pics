@@ -1,0 +1,23 @@
+
+<rss version="0.91">
+	<channel>
+		<title>HiRISE: High Resolution Imaging Science Experiment (NASA)</title>
+		<link>https://uahirise.org</link>
+		<description>Updates from the HiRISE camera onboard the Mars Reconnaissance Orbiter (MRO/NASA). We are based at the University of Arizona in Tucson, Ariz.</description>
+		<language>en-us</language>
+		<managingEditor>editor@uahirise.org (Ari)</managingEditor>
+		<pubDate>Thu, 10 Dec 2026 8:37:30 MST</pubDate>		
+
+
+		<item><title>HiPOD: Remembrance of Impacts Past</title><link>https://uahirise.org/hipod/ESP_072025_2290</link><description><![CDATA[<img src='https://static.uahirise.org/hipod/ESP_072025_2290.jpg' alt='HiRISE Picture of the Day for Thu, 10 Dec 2026' border='0' width='960' height='720' /><br />Utopia Planitia is a region well-known for its periglacial features such as polygonal-patterned ground. In order to study the mode of formation of these polygons, and the subsequent relationship with the subsurface geology, this crater presents an intriguing lobate infilling and is a particularly interesting target.  (NASA/JPL-Caltech/University of Arizona)]]></description></item>
+		
+
+		
+
+		
+		
+
+
+	</channel>
+</rss>
+
