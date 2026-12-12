@@ -1,0 +1,23 @@
+
+<rss version="0.91">
+	<channel>
+		<title>HiRISE: High Resolution Imaging Science Experiment (NASA)</title>
+		<link>https://uahirise.org</link>
+		<description>Updates from the HiRISE camera onboard the Mars Reconnaissance Orbiter (MRO/NASA). We are based at the University of Arizona in Tucson, Ariz.</description>
+		<language>en-us</language>
+		<managingEditor>editor@uahirise.org (Ari)</managingEditor>
+		<pubDate>Sat, 12 Dec 2026 8:36:50 MST</pubDate>		
+
+
+		<item><title>HiPOD: Complex Beauty</title><link>https://uahirise.org/hipod/ESP_066130_1320</link><description><![CDATA[<img src='https://static.uahirise.org/hipod/ESP_066130_1320.jpg' alt='HiRISE Picture of the Day for Sat, 12 Dec 2026' border='0' width='960' height='720' /><br />Is this some kind of inverted fluvial system? Despite some concerns about how dust storm activity might affect this observation, this is still a worthwhile target. We see a beautiful complex of sinuous and intersecting ridges, likely composed of material that was more resistant to erosion than the surrounding terrain. High resolution can help us to decipher the sedimentary and fluvial features.   (NASA/JPL-Caltech/University of Arizona)]]></description></item>
+		
+
+		
+
+		
+		
+
+
+	</channel>
+</rss>
+
