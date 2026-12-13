@@ -1,0 +1,23 @@
+
+<rss version="0.91">
+	<channel>
+		<title>HiRISE: High Resolution Imaging Science Experiment (NASA)</title>
+		<link>https://uahirise.org</link>
+		<description>Updates from the HiRISE camera onboard the Mars Reconnaissance Orbiter (MRO/NASA). We are based at the University of Arizona in Tucson, Ariz.</description>
+		<language>en-us</language>
+		<managingEditor>editor@uahirise.org (Ari)</managingEditor>
+		<pubDate>Sun, 13 Dec 2026 8:38:12 MST</pubDate>		
+
+
+		<item><title>HiPOD: Cones on a Crater Floor in Terra Sirenum</title><link>https://uahirise.org/hipod/ESP_066152_1520</link><description><![CDATA[<img src='https://static.uahirise.org/hipod/ESP_066152_1520.jpg' alt='HiRISE Picture of the Day for Sun, 13 Dec 2026' border='0' width='960' height='720' /><br />This observation focuses on a few cones in a larger cone field on a crater floor. These cones in particular are singled out because two within this target appear to flow over the southwestern edge of relatively small craters. Verifying this will help unravel the stratigraphy of this crater floor. If what is seen at larger Context Camera scale holds up, then the cones are the youngest features in this area of the crater.  (NASA/JPL-Caltech/University of Arizona)]]></description></item>
+		
+
+		
+
+		
+		
+
+
+	</channel>
+</rss>
+
