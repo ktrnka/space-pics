@@ -1,0 +1,23 @@
+
+<rss version="0.91">
+	<channel>
+		<title>HiRISE: High Resolution Imaging Science Experiment (NASA)</title>
+		<link>https://uahirise.org</link>
+		<description>Updates from the HiRISE camera onboard the Mars Reconnaissance Orbiter (MRO/NASA). We are based at the University of Arizona in Tucson, Ariz.</description>
+		<language>en-us</language>
+		<managingEditor>editor@uahirise.org (Ari)</managingEditor>
+		<pubDate>Mon, 14 Dec 2026 8:40:19 MST</pubDate>		
+
+
+		<item><title>HiPOD: Megadune Changes</title><link>https://uahirise.org/hipod/ESP_077529_2630</link><description><![CDATA[<img src='https://static.uahirise.org/hipod/ESP_077529_2630.jpg' alt='HiRISE Picture of the Day for Mon, 14 Dec 2026' border='0' width='960' height='720' /><br />This image provides additional context for dunes in another observation we obtained in 2008. These very large barchans (horn-shaped dunes) indicate unidirectional flow and high sand supply. We also want to monitor seasonal changes of local sand sources.  (NASA/JPL-Caltech/University of Arizona)]]></description></item>
+		
+
+		
+
+		
+		
+
+
+	</channel>
+</rss>
+
