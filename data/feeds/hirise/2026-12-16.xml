@@ -1,0 +1,23 @@
+
+<rss version="0.91">
+	<channel>
+		<title>HiRISE: High Resolution Imaging Science Experiment (NASA)</title>
+		<link>https://uahirise.org</link>
+		<description>Updates from the HiRISE camera onboard the Mars Reconnaissance Orbiter (MRO/NASA). We are based at the University of Arizona in Tucson, Ariz.</description>
+		<language>en-us</language>
+		<managingEditor>editor@uahirise.org (Ari)</managingEditor>
+		<pubDate>Wed, 16 Dec 2026 8:35:45 MST</pubDate>		
+
+
+		<item><title>HiPOD: Weird and Wonderful</title><link>https://uahirise.org/hipod/ESP_094299_1385</link><description><![CDATA[<img src='https://static.uahirise.org/hipod/ESP_094299_1385.jpg' alt='HiRISE Picture of the Day for Wed, 16 Dec 2026' border='0' width='960' height='720' /><br />The aim of this image is to provide high-resolution data of cell-shaped formations on the surface of a debris covered glacier. We want to investigate if they are linked to an interaction between the crater ejecta and the ice.   (NASA/JPL-Caltech/University of Arizona)]]></description></item>
+		
+
+		
+
+		
+		
+
+
+	</channel>
+</rss>
+
