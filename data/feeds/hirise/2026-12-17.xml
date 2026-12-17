@@ -1,0 +1,23 @@
+
+<rss version="0.91">
+	<channel>
+		<title>HiRISE: High Resolution Imaging Science Experiment (NASA)</title>
+		<link>https://uahirise.org</link>
+		<description>Updates from the HiRISE camera onboard the Mars Reconnaissance Orbiter (MRO/NASA). We are based at the University of Arizona in Tucson, Ariz.</description>
+		<language>en-us</language>
+		<managingEditor>editor@uahirise.org (Ari)</managingEditor>
+		<pubDate>Thu, 17 Dec 2026 8:36:41 MST</pubDate>		
+
+
+		<item><title>HiPOD: An Alluvial Fan in Shalbatana Vallis</title><link>https://uahirise.org/hipod/ESP_077530_1810</link><description><![CDATA[<img src='https://static.uahirise.org/hipod/ESP_077530_1810.jpg' alt='HiRISE Picture of the Day for Thu, 17 Dec 2026' border='0' width='960' height='720' /><br />This observation features a well-preserved alluvial fan in Shalbatana Vallis with nicely exposed channel structures at its distal margins. HiRISE was requested to investigate its formation. Shalbatana Vallis formed around 3.5 billion years ago, when huge quantities of groundwater rose up to Mars&rsquo; surface.  (NASA/JPL-Caltech/University of Arizona)]]></description></item>
+		
+
+		
+
+		
+		
+
+
+	</channel>
+</rss>
+
