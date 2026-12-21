@@ -1,0 +1,23 @@
+
+<rss version="0.91">
+	<channel>
+		<title>HiRISE: High Resolution Imaging Science Experiment (NASA)</title>
+		<link>https://uahirise.org</link>
+		<description>Updates from the HiRISE camera onboard the Mars Reconnaissance Orbiter (MRO/NASA). We are based at the University of Arizona in Tucson, Ariz.</description>
+		<language>en-us</language>
+		<managingEditor>editor@uahirise.org (Ari)</managingEditor>
+		<pubDate>Mon, 21 Dec 2026 8:36:45 MST</pubDate>		
+
+
+		<item><title>HiPOD: Onward, Dunes!</title><link>https://uahirise.org/hipod/ESP_065739_1725</link><description><![CDATA[<img src='https://static.uahirise.org/hipod/ESP_065739_1725.jpg' alt='HiRISE Picture of the Day for Mon, 21 Dec 2026' border='0' width='960' height='720' /><br />Driven by the relentless Martian winds, these dunes are making their way slowly across the landscape in Ganges Chasma, situated at the eastern end of the vast Valles Marineris system. One of our goals with this observation is to create a digital terrain model that allows us to measure seasonal changes with better accuracy.   (NASA/JPL-Caltech/University of Arizona)]]></description></item>
+		
+
+		
+
+		
+		
+
+
+	</channel>
+</rss>
+
