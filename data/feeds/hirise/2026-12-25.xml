@@ -1,0 +1,23 @@
+
+<rss version="0.91">
+	<channel>
+		<title>HiRISE: High Resolution Imaging Science Experiment (NASA)</title>
+		<link>https://uahirise.org</link>
+		<description>Updates from the HiRISE camera onboard the Mars Reconnaissance Orbiter (MRO/NASA). We are based at the University of Arizona in Tucson, Ariz.</description>
+		<language>en-us</language>
+		<managingEditor>editor@uahirise.org (Ari)</managingEditor>
+		<pubDate>Fri, 25 Dec 2026 8:37:16 MST</pubDate>		
+
+
+		<item><title>HiPOD: The Mottled Surface of Gale Crater Ejecta </title><link>https://uahirise.org/hipod/ESP_065785_1725</link><description><![CDATA[<img src='https://static.uahirise.org/hipod/ESP_065785_1725.jpg' alt='HiRISE Picture of the Day for Fri, 25 Dec 2026' border='0' width='960' height='720' /><br />Also visible in Context Camera images, this might be an &ldquo;erosional window&rdquo; down into the ejecta deposit. Perhaps some of the material is superimposed on the ejecta blanket. What does the mottling tell us about the ejecta, if anything? Differing rock characteristics or maybe patches of impact melt?  (NASA/JPL-Caltech/University of Arizona)]]></description></item>
+		
+
+		
+
+		
+		
+
+
+	</channel>
+</rss>
+
