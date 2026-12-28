@@ -1,0 +1,23 @@
+
+<rss version="0.91">
+	<channel>
+		<title>HiRISE: High Resolution Imaging Science Experiment (NASA)</title>
+		<link>https://uahirise.org</link>
+		<description>Updates from the HiRISE camera onboard the Mars Reconnaissance Orbiter (MRO/NASA). We are based at the University of Arizona in Tucson, Ariz.</description>
+		<language>en-us</language>
+		<managingEditor>editor@uahirise.org (Ari)</managingEditor>
+		<pubDate>Mon, 28 Dec 2026 8:37:08 MST</pubDate>		
+
+
+		<item><title>HiPOD: Fascinating Formations</title><link>https://uahirise.org/hipod/ESP_071025_2025</link><description><![CDATA[<img src='https://static.uahirise.org/hipod/ESP_071025_2025.jpg' alt='HiRISE Picture of the Day for Mon, 28 Dec 2026' border='0' width='960' height='720' /><br />Also visible in a Context Camera image, there might be a fluvial sediment fan or delta at the terminus of a potential fluvial ridge (inverted channel) in this observation. Also of note are the fascinating groups of blocks and thin channels that are peppered with small impact craters. These blocks give the terrain an almost scaly appearance. This scene is in Antoniadi Crater.  (NASA/JPL-Caltech/University of Arizona)]]></description></item>
+		
+
+		
+
+		
+		
+
+
+	</channel>
+</rss>
+
