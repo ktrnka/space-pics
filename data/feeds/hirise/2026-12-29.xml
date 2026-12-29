@@ -1,0 +1,23 @@
+
+<rss version="0.91">
+	<channel>
+		<title>HiRISE: High Resolution Imaging Science Experiment (NASA)</title>
+		<link>https://uahirise.org</link>
+		<description>Updates from the HiRISE camera onboard the Mars Reconnaissance Orbiter (MRO/NASA). We are based at the University of Arizona in Tucson, Ariz.</description>
+		<language>en-us</language>
+		<managingEditor>editor@uahirise.org (Ari)</managingEditor>
+		<pubDate>Tue, 29 Dec 2026 8:36:54 MST</pubDate>		
+
+
+		<item><title>HiPOD: A Streamlined Feature in Marte Vallis</title><link>https://uahirise.org/hipod/ESP_065203_1910</link><description><![CDATA[<img src='https://static.uahirise.org/hipod/ESP_065203_1910.jpg' alt='HiRISE Picture of the Day for Tue, 29 Dec 2026' border='0' width='960' height='720' /><br />This observation site includes both fluvial features and possible volcanic features.A high resolution image can contribute towards a better understanding of the fluvial and volcanic histories of this region. Marte Vallis is a valley that has been identified as an outflow channel, possible created by a catastrophic release of water from aquifers beneath the Martian surface.  (NASA/JPL-Caltech/University of Arizona)]]></description></item>
+		
+
+		
+
+		
+		
+
+
+	</channel>
+</rss>
+
