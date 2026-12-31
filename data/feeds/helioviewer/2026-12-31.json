@@ -1,0 +1,1519 @@
+{
+ "requested_for": "2026-12-31T12:00:00+00:00",
+ "fetched_at": "2026-12-31T15:35:57.636813+00:00",
+ "layers": [
+  {
+   "source_id": 4,
+   "spacecraft": "SOHO",
+   "instrument": "LASCO C2",
+   "measurement": "white-light",
+   "closest": {
+    "id": "195373681",
+    "date": "2026-12-31 11:24:24",
+    "name": "LASCO C2",
+    "scale": 11.9,
+    "scaleCorrection": 1,
+    "width": 1024,
+    "height": 1024,
+    "refPixelX": 511.2,
+    "refPixelY": 507.5,
+    "offsetX": 0,
+    "offsetY": 0,
+    "rotation": 173.839,
+    "wcs": {
+     "scaleX": 11.9,
+     "scaleY": 11.9,
+     "cdeltX": 11.9,
+     "cdeltY": 11.9,
+     "pc": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "cd": [
+      [
+       11.9,
+       0
+      ],
+      [
+       0,
+       11.9
+      ]
+     ]
+    },
+    "rsun": 80.64235294117648,
+    "dsun": 149597870700,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 2
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-31T11%3A24%3A24Z&imageScale=11.9&layers=%5B4%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-31T11%3A24%3A24Z&imageScale=23.8&layers=%5B4%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 5,
+   "spacecraft": "SOHO",
+   "instrument": "LASCO C3",
+   "measurement": "white-light",
+   "closest": {
+    "id": "195373659",
+    "date": "2026-12-31 11:54:09",
+    "name": "LASCO C3",
+    "scale": 56,
+    "scaleCorrection": 1,
+    "width": 1024,
+    "height": 1024,
+    "refPixelX": 519.2,
+    "refPixelY": 533.5,
+    "offsetX": 0,
+    "offsetY": 0,
+    "rotation": 173.11,
+    "wcs": {
+     "scaleX": 56,
+     "scaleY": 56,
+     "cdeltX": 56,
+     "cdeltY": 56,
+     "pc": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "cd": [
+      [
+       56,
+       0
+      ],
+      [
+       0,
+       56
+      ]
+     ]
+    },
+    "rsun": 17.1365,
+    "dsun": 149597870700,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 3
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-31T11%3A54%3A09Z&imageScale=56.0&layers=%5B5%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-31T11%3A54%3A09Z&imageScale=112.0&layers=%5B5%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 0,
+   "spacecraft": "SOHO",
+   "instrument": "EIT",
+   "measurement": "171",
+   "closest": {
+    "id": "195286588",
+    "date": "2026-12-29 13:00:30",
+    "name": "EIT 171",
+    "scale": 2.5615780903825107,
+    "scaleCorrection": 1.0267108427708609,
+    "width": 1024,
+    "height": 1024,
+    "refPixelX": 513.14,
+    "refPixelY": 521.86,
+    "offsetX": 0,
+    "offsetY": 0,
+    "rotation": 0,
+    "wcs": {
+     "scaleX": 2.5615780903825107,
+     "scaleY": 2.5615780903825107,
+     "cdeltX": 2.63,
+     "cdeltY": 2.63,
+     "pc": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "cd": [
+      [
+       2.5615780903825107,
+       0
+      ],
+      [
+       0,
+       2.5615780903825107
+      ]
+     ]
+    },
+    "rsun": 374.63,
+    "dsun": 145705942187.45087,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 1
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-29T13%3A00%3A30Z&imageScale=2.5616&layers=%5B0%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-29T13%3A00%3A30Z&imageScale=5.1232&layers=%5B0%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 1,
+   "spacecraft": "SOHO",
+   "instrument": "EIT",
+   "measurement": "195",
+   "closest": {
+    "id": "195286587",
+    "date": "2026-12-29 13:14:07",
+    "name": "EIT 195",
+    "scale": 2.5615780903825107,
+    "scaleCorrection": 1.0267108427708609,
+    "width": 1024,
+    "height": 1024,
+    "refPixelX": 512.64,
+    "refPixelY": 521.36,
+    "offsetX": 0,
+    "offsetY": 0,
+    "rotation": 0,
+    "wcs": {
+     "scaleX": 2.5615780903825107,
+     "scaleY": 2.5615780903825107,
+     "cdeltX": 2.63,
+     "cdeltY": 2.63,
+     "pc": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "cd": [
+      [
+       2.5615780903825107,
+       0
+      ],
+      [
+       0,
+       2.5615780903825107
+      ]
+     ]
+    },
+    "rsun": 374.63,
+    "dsun": 145705942187.45087,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 1
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-29T13%3A14%3A07Z&imageScale=2.5616&layers=%5B1%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-29T13%3A14%3A07Z&imageScale=5.1232&layers=%5B1%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 2,
+   "spacecraft": "SOHO",
+   "instrument": "EIT",
+   "measurement": "284",
+   "closest": {
+    "id": "195286586",
+    "date": "2026-12-29 13:06:26",
+    "name": "EIT 284",
+    "scale": 2.5615780903825107,
+    "scaleCorrection": 1.0267108427708609,
+    "width": 1024,
+    "height": 1024,
+    "refPixelX": 512.64,
+    "refPixelY": 521.86,
+    "offsetX": 0,
+    "offsetY": 0,
+    "rotation": 0,
+    "wcs": {
+     "scaleX": 2.5615780903825107,
+     "scaleY": 2.5615780903825107,
+     "cdeltX": 2.63,
+     "cdeltY": 2.63,
+     "pc": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "cd": [
+      [
+       2.5615780903825107,
+       0
+      ],
+      [
+       0,
+       2.5615780903825107
+      ]
+     ]
+    },
+    "rsun": 374.63,
+    "dsun": 145705942187.45087,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 1
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-29T13%3A06%3A26Z&imageScale=2.5616&layers=%5B2%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-29T13%3A06%3A26Z&imageScale=5.1232&layers=%5B2%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 3,
+   "spacecraft": "SOHO",
+   "instrument": "EIT",
+   "measurement": "304",
+   "closest": {
+    "id": "195286585",
+    "date": "2026-12-29 13:20:00",
+    "name": "EIT 304",
+    "scale": 2.5615780903825107,
+    "scaleCorrection": 1.0267108427708609,
+    "width": 1024,
+    "height": 1024,
+    "refPixelX": 513.14,
+    "refPixelY": 521.36,
+    "offsetX": 0,
+    "offsetY": 0,
+    "rotation": 0,
+    "wcs": {
+     "scaleX": 2.5615780903825107,
+     "scaleY": 2.5615780903825107,
+     "cdeltX": 2.63,
+     "cdeltY": 2.63,
+     "pc": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "cd": [
+      [
+       2.5615780903825107,
+       0
+      ],
+      [
+       0,
+       2.5615780903825107
+      ]
+     ]
+    },
+    "rsun": 374.63,
+    "dsun": 145705942187.45087,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 1
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-29T13%3A20%3A00Z&imageScale=2.5616&layers=%5B3%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-29T13%3A20%3A00Z&imageScale=5.1232&layers=%5B3%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 20,
+   "spacecraft": "STEREO-A",
+   "instrument": "EUVI",
+   "measurement": "171",
+   "closest": {
+    "id": "195384699",
+    "date": "2026-12-28 23:58:00",
+    "name": "EUVI-A 171",
+    "scale": 1.5306412287898963,
+    "scaleCorrection": 1.0373260370461026,
+    "width": 2048,
+    "height": 2048,
+    "refPixelX": 1023.71,
+    "refPixelY": 921.901,
+    "offsetX": 0,
+    "offsetY": 0,
+    "rotation": -3.2487804e-08,
+    "wcs": {
+     "scaleX": 1.5306412287898963,
+     "scaleY": 1.5306412287898963,
+     "cdeltX": 1.587774,
+     "cdeltY": 1.587774,
+     "pc": [
+      [
+       1,
+       5.6701914e-10
+      ],
+      [
+       -5.6701914e-10,
+       1
+      ]
+     ],
+     "cd": [
+      [
+       1.5306412287898963,
+       8.679028731969901e-10
+      ],
+      [
+       -8.679028731969901e-10,
+       1.5306412287898963
+      ]
+     ]
+    },
+    "rsun": 626.9555412137182,
+    "dsun": 144214900000,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 2
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-28T23%3A58%3A00Z&imageScale=3.0613&layers=%5B20%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-28T23%3A58%3A00Z&imageScale=6.1226&layers=%5B20%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 21,
+   "spacecraft": "STEREO-A",
+   "instrument": "EUVI",
+   "measurement": "195",
+   "closest": {
+    "id": "195383943",
+    "date": "2026-12-28 23:57:30",
+    "name": "EUVI-A 195",
+    "scale": 1.5306413349260324,
+    "scaleCorrection": 1.0373259651169218,
+    "width": 2048,
+    "height": 2048,
+    "refPixelX": 1025.78,
+    "refPixelY": 919.772,
+    "offsetX": 0,
+    "offsetY": 0,
+    "rotation": -3.2565142e-08,
+    "wcs": {
+     "scaleX": 1.5306413349260324,
+     "scaleY": 1.5306413349260324,
+     "cdeltX": 1.587774,
+     "cdeltY": 1.587774,
+     "pc": [
+      [
+       1,
+       5.6836894e-10
+      ],
+      [
+       -5.6836894e-10,
+       1
+      ]
+     ],
+     "cd": [
+      [
+       1.5306413349260324,
+       8.69968993052094e-10
+      ],
+      [
+       -8.69968993052094e-10,
+       1.5306413349260324
+      ]
+     ]
+    },
+    "rsun": 626.9554977400205,
+    "dsun": 144214910000,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 2
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-28T23%3A57%3A30Z&imageScale=3.0613&layers=%5B21%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-28T23%3A57%3A30Z&imageScale=6.1226&layers=%5B21%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 22,
+   "spacecraft": "STEREO-A",
+   "instrument": "EUVI",
+   "measurement": "284",
+   "closest": {
+    "id": "195383930",
+    "date": "2026-12-28 22:13:30",
+    "name": "EUVI-A 284",
+    "scale": 1.5306530099010294,
+    "scaleCorrection": 1.0373180529679056,
+    "width": 2048,
+    "height": 2048,
+    "refPixelX": 1024.74,
+    "refPixelY": 920.837,
+    "offsetX": 0,
+    "offsetY": 0,
+    "rotation": -3.1657036e-08,
+    "wcs": {
+     "scaleX": 1.5306530099010294,
+     "scaleY": 1.5306530099010294,
+     "cdeltX": 1.587774,
+     "cdeltY": 1.587774,
+     "pc": [
+      [
+       1,
+       5.5251951e-10
+      ],
+      [
+       -5.5251951e-10,
+       1
+      ]
+     ],
+     "cd": [
+      [
+       1.5306530099010294,
+       8.457156510105417e-10
+      ],
+      [
+       -8.457156510105417e-10,
+       1.5306530099010294
+      ]
+     ]
+    },
+    "rsun": 626.950715670072,
+    "dsun": 144216010000,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 2
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-28T22%3A13%3A30Z&imageScale=3.0613&layers=%5B22%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-28T22%3A13%3A30Z&imageScale=6.1226&layers=%5B22%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 23,
+   "spacecraft": "STEREO-A",
+   "instrument": "EUVI",
+   "measurement": "304",
+   "closest": {
+    "id": "195383785",
+    "date": "2026-12-28 23:55:45",
+    "name": "EUVI-A 304",
+    "scale": 1.530641547198305,
+    "scaleCorrection": 1.0373258212585896,
+    "width": 2048,
+    "height": 2048,
+    "refPixelX": 1023.71,
+    "refPixelY": 921.901,
+    "offsetX": 0,
+    "offsetY": 0,
+    "rotation": -3.2309942e-08,
+    "wcs": {
+     "scaleX": 1.530641547198305,
+     "scaleY": 1.530641547198305,
+     "cdeltX": 1.587774,
+     "cdeltY": 1.587774,
+     "pc": [
+      [
+       1,
+       5.6391486e-10
+      ],
+      [
+       -5.6391486e-10,
+       1
+      ]
+     ],
+     "cd": [
+      [
+       1.530641547198305,
+       8.631515137985157e-10
+      ],
+      [
+       -8.631515137985157e-10,
+       1.530641547198305
+      ]
+     ]
+    },
+    "rsun": 626.955410792643,
+    "dsun": 144214930000,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 2
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-28T23%3A55%3A45Z&imageScale=3.0613&layers=%5B23%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-28T23%3A55%3A45Z&imageScale=6.1226&layers=%5B23%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 28,
+   "spacecraft": "STEREO-A",
+   "instrument": "COR1",
+   "measurement": "white-light",
+   "closest": {
+    "id": "195328771",
+    "date": "2026-12-28 23:56:00",
+    "name": "COR1-A",
+    "scale": 14.468548503959422,
+    "scaleCorrection": 1.0373258931877505,
+    "width": 512,
+    "height": 512,
+    "refPixelX": 258.603,
+    "refPixelY": 250.036,
+    "offsetX": 0,
+    "offsetY": 0,
+    "rotation": -3.5290289e-13,
+    "wcs": {
+     "scaleX": 14.468548503959422,
+     "scaleY": 14.468548503959422,
+     "cdeltX": 15.0086,
+     "cdeltY": 15.0086,
+     "pc": [
+      [
+       1,
+       6.1593174e-15
+      ],
+      [
+       -6.1593174e-15,
+       1
+      ]
+     ],
+     "cd": [
+      [
+       14.468548503959422,
+       8.911638255318122e-14
+      ],
+      [
+       -8.911638255318122e-14,
+       14.468548503959422
+      ]
+     ]
+    },
+    "rsun": 66.32621093521486,
+    "dsun": 144214920000,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 2
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-28T23%3A56%3A00Z&imageScale=7.2343&layers=%5B28%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-28T23%3A56%3A00Z&imageScale=14.4685&layers=%5B28%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 29,
+   "spacecraft": "STEREO-A",
+   "instrument": "COR2",
+   "measurement": "white-light",
+   "closest": {
+    "id": "195326924",
+    "date": "2026-12-28 23:53:30",
+    "name": "COR2-A",
+    "scale": 14.171055744846239,
+    "scaleCorrection": 1.0373256774002972,
+    "width": 2048,
+    "height": 2048,
+    "refPixelX": 1016.44,
+    "refPixelY": 1023.41,
+    "offsetX": 0,
+    "offsetY": 0,
+    "rotation": 2.6855185e-12,
+    "wcs": {
+     "scaleX": 14.171055744846239,
+     "scaleY": 14.171055744846239,
+     "cdeltX": 14.7,
+     "cdeltY": 14.7,
+     "pc": [
+      [
+       1,
+       -4.6871139e-14
+      ],
+      [
+       4.6871139e-14,
+       1
+      ]
+     ],
+     "cd": [
+      [
+       14.171055744846239,
+       -6.642135235934366e-13
+      ],
+      [
+       6.642135235934366e-13,
+       14.171055744846239
+      ]
+     ]
+    },
+    "rsun": 67.71859607912455,
+    "dsun": 144214950000,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 3
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-28T23%3A53%3A30Z&imageScale=28.3421&layers=%5B29%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-28T23%3A53%3A30Z&imageScale=56.6842&layers=%5B29%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 32,
+   "spacecraft": "PROBA-2",
+   "instrument": "SWAP",
+   "measurement": "174",
+   "closest": {
+    "id": "195373196",
+    "date": "2026-12-31 11:44:09",
+    "name": "SWAP 174",
+    "scale": 3.1120419526067282,
+    "scaleCorrection": 1.016918842417651,
+    "width": 1024,
+    "height": 1024,
+    "refPixelX": 512.5,
+    "refPixelY": 512.5,
+    "offsetX": 0,
+    "offsetY": 0,
+    "rotation": 0,
+    "wcs": {
+     "scaleX": 3.1120419526067282,
+     "scaleY": 3.1120419526067282,
+     "cdeltX": 3.1646941,
+     "cdeltY": 3.1646941,
+     "pc": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "cd": [
+      [
+       3.1120419526067282,
+       0
+      ],
+      [
+       0,
+       3.1120419526067282
+      ]
+     ]
+    },
+    "rsun": 308.3615907265729,
+    "dsun": 147108957431,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 1
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-31T11%3A44%3A09Z&imageScale=3.112&layers=%5B32%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-31T11%3A44%3A09Z&imageScale=6.2241&layers=%5B32%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 2000,
+   "spacecraft": "GOES",
+   "instrument": "SUVI",
+   "measurement": "94",
+   "closest": {
+    "id": "195370249",
+    "date": "2026-12-31 11:58:12",
+    "name": "SUVI 94",
+    "scale": 2.4582195704033625,
+    "scaleCorrection": 1.0169962155129135,
+    "width": 1280,
+    "height": 1280,
+    "refPixelX": 640.5,
+    "refPixelY": 640.5,
+    "offsetX": 0,
+    "offsetY": 0,
+    "rotation": 0,
+    "wcs": {
+     "scaleX": 2.4582195704033625,
+     "scaleY": 2.4582195704033625,
+     "cdeltX": 2.5,
+     "cdeltY": 2.5,
+     "pc": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "cd": [
+      [
+       2.4582195704033625,
+       0
+      ],
+      [
+       0,
+       2.4582195704033625
+      ]
+     ]
+    },
+    "rsun": 390.3817264958699,
+    "dsun": 147097765378.1647,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 1
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-31T11%3A58%3A12Z&imageScale=3.0728&layers=%5B2000%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-31T11%3A58%3A12Z&imageScale=6.1455&layers=%5B2000%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 2001,
+   "spacecraft": "GOES",
+   "instrument": "SUVI",
+   "measurement": "131",
+   "closest": {
+    "id": "195370557",
+    "date": "2026-12-31 11:59:22",
+    "name": "SUVI 131",
+    "scale": 2.4582163425324994,
+    "scaleCorrection": 1.0169975509252591,
+    "width": 1280,
+    "height": 1280,
+    "refPixelX": 640.5,
+    "refPixelY": 640.5,
+    "offsetX": 0,
+    "offsetY": 0,
+    "rotation": 0,
+    "wcs": {
+     "scaleX": 2.4582163425324994,
+     "scaleY": 2.4582163425324994,
+     "cdeltX": 2.5,
+     "cdeltY": 2.5,
+     "pc": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "cd": [
+      [
+       2.4582163425324994,
+       0
+      ],
+      [
+       0,
+       2.4582163425324994
+      ]
+     ]
+    },
+    "rsun": 390.38223910404776,
+    "dsun": 147097572225.12152,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 1
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-31T11%3A59%3A22Z&imageScale=3.0728&layers=%5B2001%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-31T11%3A59%3A22Z&imageScale=6.1455&layers=%5B2001%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 2002,
+   "spacecraft": "GOES",
+   "instrument": "SUVI",
+   "measurement": "171",
+   "closest": {
+    "id": "195370554",
+    "date": "2026-12-31 12:00:42",
+    "name": "SUVI 171",
+    "scale": 2.4582126568026617,
+    "scaleCorrection": 1.0169990757641327,
+    "width": 1280,
+    "height": 1280,
+    "refPixelX": 640.5,
+    "refPixelY": 640.5,
+    "offsetX": 0,
+    "offsetY": 0,
+    "rotation": 0,
+    "wcs": {
+     "scaleX": 2.4582126568026617,
+     "scaleY": 2.4582126568026617,
+     "cdeltX": 2.5,
+     "cdeltY": 2.5,
+     "pc": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "cd": [
+      [
+       2.4582126568026617,
+       0
+      ],
+      [
+       0,
+       2.4582126568026617
+      ]
+     ]
+    },
+    "rsun": 390.38282442503817,
+    "dsun": 147097351674.18723,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 1
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-31T12%3A00%3A42Z&imageScale=3.0728&layers=%5B2002%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-31T12%3A00%3A42Z&imageScale=6.1455&layers=%5B2002%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 2003,
+   "spacecraft": "GOES",
+   "instrument": "SUVI",
+   "measurement": "195",
+   "closest": {
+    "id": "195370739",
+    "date": "2026-12-31 12:01:52",
+    "name": "SUVI 195",
+    "scale": 2.4582094357051716,
+    "scaleCorrection": 1.0170004083817374,
+    "width": 1280,
+    "height": 1280,
+    "refPixelX": 640.5,
+    "refPixelY": 640.5,
+    "offsetX": 0,
+    "offsetY": 0,
+    "rotation": 0,
+    "wcs": {
+     "scaleX": 2.4582094357051716,
+     "scaleY": 2.4582094357051716,
+     "cdeltX": 2.5,
+     "cdeltY": 2.5,
+     "pc": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "cd": [
+      [
+       2.4582094357051716,
+       0
+      ],
+      [
+       0,
+       2.4582094357051716
+      ]
+     ]
+    },
+    "rsun": 390.38333596043367,
+    "dsun": 147097158926.45688,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 1
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-31T12%3A01%3A52Z&imageScale=3.0728&layers=%5B2003%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-31T12%3A01%3A52Z&imageScale=6.1455&layers=%5B2003%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 2004,
+   "spacecraft": "GOES",
+   "instrument": "SUVI",
+   "measurement": "284",
+   "closest": {
+    "id": "195370963",
+    "date": "2026-12-31 12:01:12",
+    "name": "SUVI 284",
+    "scale": 2.458211275758094,
+    "scaleCorrection": 1.016999647123097,
+    "width": 1280,
+    "height": 1280,
+    "refPixelX": 640.5,
+    "refPixelY": 640.5,
+    "offsetX": 0,
+    "offsetY": 0,
+    "rotation": 0,
+    "wcs": {
+     "scaleX": 2.458211275758094,
+     "scaleY": 2.458211275758094,
+     "cdeltX": 2.5,
+     "cdeltY": 2.5,
+     "pc": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "cd": [
+      [
+       2.458211275758094,
+       0
+      ],
+      [
+       0,
+       2.458211275758094
+      ]
+     ]
+    },
+    "rsun": 390.38304374551905,
+    "dsun": 147097269033.65656,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 1
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-31T12%3A01%3A12Z&imageScale=3.0728&layers=%5B2004%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-31T12%3A01%3A12Z&imageScale=6.1455&layers=%5B2004%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 2005,
+   "spacecraft": "GOES",
+   "instrument": "SUVI",
+   "measurement": "304",
+   "closest": {
+    "id": "195371068",
+    "date": "2026-12-31 11:59:12",
+    "name": "SUVI 304",
+    "scale": 2.4582168024368345,
+    "scaleCorrection": 1.0169973606566132,
+    "width": 1280,
+    "height": 1280,
+    "refPixelX": 640.5,
+    "refPixelY": 640.5,
+    "offsetX": 0,
+    "offsetY": 0,
+    "rotation": 0,
+    "wcs": {
+     "scaleX": 2.4582168024368345,
+     "scaleY": 2.4582168024368345,
+     "cdeltX": 2.5,
+     "cdeltY": 2.5,
+     "pc": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "cd": [
+      [
+       2.4582168024368345,
+       0
+      ],
+      [
+       0,
+       2.4582168024368345
+      ]
+     ]
+    },
+    "rsun": 390.382166067982,
+    "dsun": 147097599745.4052,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 1
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-31T11%3A59%3A12Z&imageScale=3.0728&layers=%5B2005%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-31T11%3A59%3A12Z&imageScale=6.1455&layers=%5B2005%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 132,
+   "spacecraft": "GOES",
+   "instrument": "CCOR-1",
+   "measurement": "white-light",
+   "closest": {
+    "id": "195371568",
+    "date": "2026-12-31 12:00:26",
+    "name": "GOES CCOR-1",
+    "scale": 38.01778352737745,
+    "scaleCorrection": 1.0169990871209378,
+    "width": 1024,
+    "height": 960,
+    "refPixelX": 502.106505037989,
+    "refPixelY": 485.699677323197,
+    "offsetX": 0.22629789508718876,
+    "offsetY": -0.10596790798592487,
+    "rotation": -1.7221866267758172,
+    "wcs": {
+     "scaleX": 38.01778352737745,
+     "scaleY": 38.01778352737745,
+     "cdeltX": 38.6640511417043,
+     "cdeltY": 38.6640511417043,
+     "pc": [
+      [
+       0.9995482975288396,
+       0.030053301103178966
+      ],
+      [
+       -0.03005330110317896,
+       0.9995482975288396
+      ]
+     ],
+     "cd": [
+      [
+       38.00061080061009,
+       1.142559895623752
+      ],
+      [
+       -1.1425598956237517,
+       38.00061080061009
+      ]
+     ]
+    },
+    "rsun": 25.230839031588616,
+    "dsun": 147097350031.5545,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 1
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-31T12%3A00%3A26Z&imageScale=38.0178&layers=%5B132%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-31T12%3A00%3A26Z&imageScale=76.0356&layers=%5B132%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 94,
+   "spacecraft": "GONG",
+   "instrument": "H-alpha",
+   "measurement": "6562",
+   "closest": {
+    "id": "195370142",
+    "date": "2026-12-31 11:59:42",
+    "name": "GONG H-alpha",
+    "scale": 1.0662848512432241,
+    "scaleCorrection": 1.0169332353392473,
+    "width": 2048,
+    "height": 2048,
+    "refPixelX": 1024.5,
+    "refPixelY": 1024.5,
+    "offsetX": 0,
+    "offsetY": 0,
+    "rotation": 0,
+    "wcs": {
+     "scaleX": 1.0662848512432241,
+     "scaleY": 1.0662848512432241,
+     "cdeltX": 1.084340503568,
+     "cdeltY": 1.084340503568,
+     "pc": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "cd": [
+      [
+       1.0662848512432241,
+       0
+      ],
+      [
+       0,
+       1.0662848512432241
+      ]
+     ]
+    },
+    "rsun": 899.988402612222,
+    "dsun": 147106875359.516,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 1
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-31T11%3A59%3A42Z&imageScale=2.1326&layers=%5B94%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-31T11%3A59%3A42Z&imageScale=4.2651&layers=%5B94%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 83,
+   "spacecraft": "MLSO",
+   "instrument": "KCor",
+   "measurement": "735",
+   "closest": {
+    "id": "195338656",
+    "date": "2026-12-31 01:52:51",
+    "name": "COSMO KCor",
+    "scale": 5.464432260331631,
+    "scaleCorrection": 1.016940047064057,
+    "width": 1024,
+    "height": 1024,
+    "refPixelX": 512.5,
+    "refPixelY": 512.5,
+    "offsetX": 0,
+    "offsetY": 0,
+    "rotation": 0,
+    "wcs": {
+     "scaleX": 5.464432260331631,
+     "scaleY": 5.464432260331631,
+     "cdeltX": 5.557,
+     "cdeltY": 5.557,
+     "pc": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "cd": [
+      [
+       5.464432260331631,
+       0
+      ],
+      [
+       0,
+       5.464432260331631
+      ]
+     ]
+    },
+    "rsun": 175.61,
+    "dsun": 147105890000,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 1
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-31T01%3A52%3A51Z&imageScale=5.4644&layers=%5B83%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-12-31T01%3A52%3A51Z&imageScale=10.9289&layers=%5B83%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 10001,
+   "spacecraft": "Hinode",
+   "instrument": "XRT",
+   "measurement": "any",
+   "closest": {
+    "id": "195079965",
+    "date": "2026-11-30 23:59:39",
+    "name": "XRT Al_poly/Open",
+    "scale": 8.120855380918199,
+    "scaleCorrection": 1.0132922720598425,
+    "width": 256,
+    "height": 256,
+    "refPixelX": 82.34576122885474,
+    "refPixelY": 97.6614816255104,
+    "offsetX": 379.794,
+    "offsetY": 253.764,
+    "rotation": 0,
+    "wcs": {
+     "scaleX": 8.120855380918199,
+     "scaleY": 8.120855380918199,
+     "cdeltX": 8.2288,
+     "cdeltY": 8.2288,
+     "pc": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "cd": [
+      [
+       8.120855380918199,
+       0
+      ],
+      [
+       0,
+       8.120855380918199
+      ]
+     ]
+    },
+    "rsun": 118.17031026742606,
+    "dsun": 147635460000,
+    "sunCenterOffsetParams": {
+     "XCEN": "379.79400",
+     "YCEN": "253.76400",
+     "CDELT1": "8.2288000",
+     "CDELT2": "8.2288000"
+    },
+    "layeringOrder": 1
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-11-30T23%3A59%3A39Z&imageScale=2.0302&layers=%5B10001%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-11-30T23%3A59%3A39Z&imageScale=4.0604&layers=%5B10001%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 84,
+   "spacecraft": "Solar Orbiter",
+   "instrument": "EUI FSI",
+   "measurement": "174",
+   "closest": {
+    "id": "176359075",
+    "date": "2025-01-31 23:54:55",
+    "name": "EUI FSI 174",
+    "scale": 3.804699525423317,
+    "scaleCorrection": 1.1670105406039875,
+    "width": 3040,
+    "height": 3072,
+    "refPixelX": 1518.4614767124172,
+    "refPixelY": 1511.3157974476198,
+    "offsetX": 93.96419936876168,
+    "offsetY": 100.4469942560011,
+    "rotation": -7.477494274142168,
+    "wcs": {
+     "scaleX": 3.804699525423317,
+     "scaleY": 3.804699525423317,
+     "cdeltX": 4.44012445,
+     "cdeltY": 4.44012445,
+     "pc": [
+      [
+       0.9914960554469167,
+       0.1301367435938237
+      ],
+      [
+       -0.1301367435938237,
+       0.9914960554469167
+      ]
+     ],
+     "cd": [
+      [
+       3.772344571617975,
+       0.495131206591557
+      ],
+      [
+       -0.495131206591557,
+       3.772344571617975
+      ]
+     ]
+    },
+    "rsun": 252.11779038679984,
+    "dsun": 128188962734.283,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 1
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2025-01-31T23%3A54%3A55Z&imageScale=11.2952&layers=%5B84%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2025-01-31T23%3A54%3A55Z&imageScale=22.5904&layers=%5B84%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 85,
+   "spacecraft": "Solar Orbiter",
+   "instrument": "EUI FSI",
+   "measurement": "304",
+   "closest": {
+    "id": "176358730",
+    "date": "2025-01-31 23:54:20",
+    "name": "EUI FSI 304",
+    "scale": 3.8047102384070213,
+    "scaleCorrection": 1.1670072546336716,
+    "width": 3040,
+    "height": 3072,
+    "refPixelX": 1518.4836112672301,
+    "refPixelY": 1511.4726244996534,
+    "offsetX": 93.77615873898681,
+    "offsetY": 99.7693532742623,
+    "rotation": -7.477506971297472,
+    "wcs": {
+     "scaleX": 3.8047102384070213,
+     "scaleY": 3.8047102384070213,
+     "cdeltX": 4.44012445,
+     "cdeltY": 4.44012445,
+     "pc": [
+      [
+       0.9914960266076572,
+       0.1301369633164512
+      ],
+      [
+       -0.1301369633164512,
+       0.9914960266076572
+      ]
+     ],
+     "cd": [
+      [
+       3.7723550837740336,
+       0.4951334367253008
+      ],
+      [
+       -0.4951334367253008,
+       3.7723550837740336
+      ]
+     ]
+    },
+    "rsun": 252.11708048771968,
+    "dsun": 128189323679.0198,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 1
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2025-01-31T23%3A54%3A20Z&imageScale=11.2952&layers=%5B85%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2025-01-31T23%3A54%3A20Z&imageScale=22.5905&layers=%5B85%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 86,
+   "spacecraft": "Solar Orbiter",
+   "instrument": "EUI HRI",
+   "measurement": "174",
+   "closest": {
+    "id": "176350966",
+    "date": "2025-01-19 21:36:55",
+    "name": "EUI HRI 174",
+    "scale": 0.45027235305114083,
+    "scaleCorrection": 1.0926720165386656,
+    "width": 2048,
+    "height": 2048,
+    "refPixelX": 1247.1051941489188,
+    "refPixelY": 750.5098777043808,
+    "offsetX": -155.9719787857392,
+    "offsetY": 126.8945849190109,
+    "rotation": -8.211953895581287,
+    "wcs": {
+     "scaleX": 0.45027235305114083,
+     "scaleY": 0.45027235305114083,
+     "cdeltX": 0.492,
+     "cdeltY": 0.492,
+     "pc": [
+      [
+       0.98974645200203,
+       0.1428354324017439
+      ],
+      [
+       -0.1428354324017439,
+       0.98974645200203
+      ]
+     ],
+     "cd": [
+      [
+       0.4456554638669721,
+       0.0643148462466104
+      ],
+      [
+       -0.0643148462466104,
+       0.4456554638669721
+      ]
+     ]
+    },
+    "rsun": 2130.3370063099474,
+    "dsun": 136910132625.0596,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 1
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2025-01-19T21%3A36%3A55Z&imageScale=0.9005&layers=%5B86%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2025-01-19T21%3A36%3A55Z&imageScale=1.8011&layers=%5B86%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 87,
+   "spacecraft": "Solar Orbiter",
+   "instrument": "EUI HRI",
+   "measurement": "1216",
+   "closest": {
+    "id": "176358017",
+    "date": "2025-01-30 17:58:23",
+    "name": "EUI HRI 1216",
+    "scale": 0.8883687284369235,
+    "scaleCorrection": 1.1571771575174157,
+    "width": 1024,
+    "height": 1024,
+    "refPixelX": 584.3383583368146,
+    "refPixelY": 386.00028743076825,
+    "offsetX": -54.81966204450295,
+    "offsetY": 139.1382309403536,
+    "rotation": -8.087804413880795,
+    "wcs": {
+     "scaleX": 0.8883687284369235,
+     "scaleY": 0.8883687284369235,
+     "cdeltX": 1.028,
+     "cdeltY": 1.028,
+     "pc": [
+      [
+       0.9900536265576189,
+       0.1406904991110164
+      ],
+      [
+       -0.1406904991110164,
+       0.9900536265576189
+      ]
+     ],
+     "cd": [
+      [
+       0.8795326813093566,
+       0.12498503979840975
+      ],
+      [
+       -0.12498503979840975,
+       0.8795326813093566
+      ]
+     ]
+    },
+    "rsun": 1079.7682625557657,
+    "dsun": 129278278376.0995,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 1
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2025-01-30T17%3A58%3A23Z&imageScale=0.8884&layers=%5B87%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2025-01-30T17%3A58%3A23Z&imageScale=1.7767&layers=%5B87%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 503,
+   "spacecraft": "Solar Orbiter",
+   "instrument": "SoloHI",
+   "measurement": "difference",
+   "closest": {
+    "id": "191988350",
+    "date": "2026-04-10 22:49:13",
+    "name": "SoloHI",
+    "scale": 51.71478107319579,
+    "scaleCorrection": 1.4348129965971959,
+    "width": 2008,
+    "height": 2072,
+    "refPixelX": 2223.2107833807154,
+    "refPixelY": 1021.9072486716253,
+    "offsetX": -24.8455,
+    "offsetY": 2.86767,
+    "rotation": 0,
+    "wcs": {
+     "scaleX": 51.71478107319579,
+     "scaleY": 51.71478107319579,
+     "cdeltX": 74.20103999999999,
+     "cdeltY": 74.20103999999999,
+     "pc": [
+      [
+       0.994552,
+       0.104245
+      ],
+      [
+       -0.104245,
+       0.994552
+      ]
+     ],
+     "cd": [
+      [
+       51.43303894590902,
+       5.391007352975295
+      ],
+      [
+       -5.391007352975295,
+       51.43303894590902
+      ]
+     ]
+    },
+    "rsun": 18.543030050252664,
+    "dsun": 104262974377,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 1
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-04-10T22%3A49%3A13Z&imageScale=101.4095&layers=%5B503%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-04-10T22%3A49%3A13Z&imageScale=202.8189&layers=%5B503%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  },
+  {
+   "source_id": 131,
+   "spacecraft": "PUNCH",
+   "instrument": "WFI+NFI",
+   "measurement": "total brightness",
+   "closest": {
+    "id": "195382205",
+    "date": "2026-11-02 23:44:00",
+    "name": "PUNCH",
+    "scale": 80.36700913889695,
+    "scaleCorrection": 1.0078762525554368,
+    "width": 4096,
+    "height": 4096,
+    "refPixelX": 2048,
+    "refPixelY": 2048,
+    "offsetX": 0,
+    "offsetY": 0,
+    "rotation": 0,
+    "wcs": {
+     "scaleX": 80.36700913889695,
+     "scaleY": 80.36700913889695,
+     "cdeltX": 81,
+     "cdeltY": 81,
+     "pc": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "cd": [
+      [
+       80.36700913889695,
+       0
+      ],
+      [
+       0,
+       80.36700913889695
+      ]
+     ]
+    },
+    "rsun": 11.935633413545979,
+    "dsun": 148428807922.3015,
+    "sunCenterOffsetParams": [],
+    "layeringOrder": 1
+   },
+   "display_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-11-02T23%3A44%3A00Z&imageScale=321.468&layers=%5B131%2C1%2C100%5D&x0=0&y0=0&width=1024&height=1024&display=true&watermark=false",
+   "preview_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2026-11-02T23%3A44%3A00Z&imageScale=642.9361&layers=%5B131%2C1%2C100%5D&x0=0&y0=0&width=512&height=512&display=true&watermark=false"
+  }
+ ]
+}

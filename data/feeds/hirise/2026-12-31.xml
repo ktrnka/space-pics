@@ -1,0 +1,23 @@
+
+<rss version="0.91">
+	<channel>
+		<title>HiRISE: High Resolution Imaging Science Experiment (NASA)</title>
+		<link>https://uahirise.org</link>
+		<description>Updates from the HiRISE camera onboard the Mars Reconnaissance Orbiter (MRO/NASA). We are based at the University of Arizona in Tucson, Ariz.</description>
+		<language>en-us</language>
+		<managingEditor>editor@uahirise.org (Ari)</managingEditor>
+		<pubDate>Thu, 31 Dec 2026 8:36:58 MST</pubDate>		
+
+
+		<item><title>HiPOD: The Complexities of Rock</title><link>https://uahirise.org/hipod/ESP_066424_1820</link><description><![CDATA[<img src='https://static.uahirise.org/hipod/ESP_066424_1820.jpg' alt='HiRISE Picture of the Day for Thu, 31 Dec 2026' border='0' width='960' height='720' /><br />This stunning image gives us a glimpse of rock structures in Aram Chaos. Our goal is to study the complex superposition relationships among the fractured blocks. A digital terrain model can help us to understanding the orientation of the bedding as well. Aram Chaos is at the eastern end of Valles Marineris and is a circular depression created by various geological processes.  (NASA/JPL-Caltech/University of Arizona)]]></description></item>
+		
+
+		
+
+		
+		
+
+
+	</channel>
+</rss>
+
