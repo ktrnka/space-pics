@@ -1,0 +1,23 @@
+
+<rss version="0.91">
+	<channel>
+		<title>HiRISE: High Resolution Imaging Science Experiment (NASA)</title>
+		<link>https://uahirise.org</link>
+		<description>Updates from the HiRISE camera onboard the Mars Reconnaissance Orbiter (MRO/NASA). We are based at the University of Arizona in Tucson, Ariz.</description>
+		<language>en-us</language>
+		<managingEditor>editor@uahirise.org (Ari)</managingEditor>
+		<pubDate>Sat, 2 Jan 2027 8:36:16 MST</pubDate>		
+
+
+		<item><title>HiPOD: Dunes in Capen</title><link>https://uahirise.org/hipod/ESP_018186_1865</link><description><![CDATA[<img src='https://static.uahirise.org/hipod/ESP_018186_1865.jpg' alt='HiRISE Picture of the Day for Sat, 2 Jan 2027' border='0' width='960' height='720' /><br />This observation gives us a nice view of dunes on the floor of Capen Crater, located in Terra Sabea. However, our primary interest is with the dark-toned layered material the dunes are mostly covering up. Capen is a 70-kilometer impact crater named for astronomer Charles Capen, an apprentice to Clyde Tombaugh, the discoverer of Pluto.  (NASA/JPL-Caltech/University of Arizona)]]></description></item>
+		
+
+		
+
+		
+		
+
+
+	</channel>
+</rss>
+
